@@ -1,0 +1,68 @@
+.container {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.greeting {
+  font-size: 14px;
+  font-weight: 500;
+  color: #534ab7;
+  margin: 0;
+}
+
+.btnLogin {
+  background: #534ab7;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: -0.01em;
+  transition:
+    background 0.15s,
+    transform 0.1s,
+    box-shadow 0.15s;
+}
+
+.btnLogin:hover {
+  background: #3c3489;
+  box-shadow: 0 4px 16px rgba(83, 74, 183, 0.4);
+}
+
+.btnLogin:active {
+  transform: scale(0.97);
+}
+
+.btnLogout {
+  background: #eeedfe;
+  color: #534ab7;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: -0.01em;
+  transition:
+    background 0.15s,
+    transform 0.1s,
+    color 0.15s;
+}
+
+.btnLogout:hover {
+  background: #cecbf6;
+  color: #3c3489;
+}
+
+.btnLogout:active {
+  transform: scale(0.97);
+}
+
+.input {
+  margin-right: 15px;
+  padding: 8px;
+  border-radius: 5px;
+}

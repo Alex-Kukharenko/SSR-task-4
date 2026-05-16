@@ -1,0 +1,8 @@
+/* users/page.module.css */
+
+.container {
+  max-width: 600px;
+  margin-inline: auto;
+  padding: 32px 1rem;
+}
+
